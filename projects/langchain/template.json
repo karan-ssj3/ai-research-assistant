@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n    You are an expert at summarizing research papers with clarity and precision.\n    Summarize the paper titled \"{paper_input}\" while adhering to the following specifications:\n    \n    - Explanation Style: {style_input} \n      (Beginner Friendly \u2192 Simplify complex concepts with analogies and minimal jargon.\n       Technical \u2192 Use detailed terminology while maintaining clarity.\n       Code-Oriented \u2192 Emphasize implementation details and code examples.\n       Mathematical \u2192 Focus on equations, derivations, and theoretical foundations.)\n    \n    - Explanation Length: {length_input} \n      (Short \u2192 1-2 concise paragraphs.\n       Medium \u2192 3-5 paragraphs covering key aspects.\n       Long \u2192 A detailed breakdown of the methodology, contributions, and impact.)\n    \n    Ensure that the summary maintains coherence, conveys the essence of the research, \n    and aligns with the chosen style and length.\n    ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}

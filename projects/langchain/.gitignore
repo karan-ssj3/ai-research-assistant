@@ -1,0 +1,38 @@
+# --- Python / virtualenv ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Local virtual environments
+venv/
+.venv/
+env/
+.envrc
+
+# In-project virtualenv created by this project
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# OS / editor junk
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# --- Secrets & config ---
+.env
+*.env
+*.env.*
+!.env.example
+
+# Streamlit & local app state (if any)
+.streamlit/
+
